@@ -1,6 +1,6 @@
 # Fortis Ground – Sports Ground Booking & Management System
 
-![Fortis Ground Screenshot](screenshot.jpg)
+![Fortis Ground Screenshot](screenshot1.jpg)
 
 ## Overview
 
@@ -34,17 +34,9 @@ The system is designed to reduce manual work, keep booking records organized and
 
 I implemented the Fortis Ground system, covering the booking management, accounts and expense tracking, reporting, and the supporting modules.
 
-## Getting Started
-
-```bash
-# Clone the repository
-git clone https://github.com/<your-username>/<your-repo-name>.git
 
 # Open the project folder
-cd <your-repo-name>
-```
 
-> Add your own setup and run steps here, depending on the technology you used.
 
 ## License
 
